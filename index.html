@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ninichh's 21 rockass 💜</title>
+  <meta name="description" content="A pastel purple birthday website for Nina's 21st birthday." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="floating-balloons" aria-hidden="true">
+    <span class="balloon b1"></span>
+    <span class="balloon b2"></span>
+    <span class="balloon b3"></span>
+    <span class="balloon b4"></span>
+    <span class="balloon b5"></span>
+  </div>
+
+  <header class="hero" id="top">
+    <nav class="nav">
+      <a href="#top" class="logo">Nina 21</a>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+      <div class="nav-links">
+        <a href="#message">Porukica</a>
+        <a href="#gallery">Galerija</a>
+        <a href="videos.html">Videos</a>
+        <a href="#fun">Fun</a>
+      </div>
+    </nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">Mala stranica a velika sijećanja <3</p>
+      <h1>Sretan ti 21 rodendannnn Ninichhh</h1>
+      <p class="hero-text">Razmisljala sam si koji bi ti bio najbolji pokloncic pa rekokh idem malo iskoristit svoja IT znanja da imas nesto sto uvik mozes pogledati</p>
+      <div class="hero-actions">
+        <a href="#gallery" class="btn primary">Mali slideshoww</a>
+        <button class="btn secondary" id="confettiBtn">Konfettttttteee 🎉</button>
+      </div>
+      <div class="age-card" aria-label="Nina is turning 21">
+        <span>21</span>
+        <small>years of Nina magic</small>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section message-section" id="message">
+      <div class="section-heading">
+        <p class="eyebrow">Za moju Ninich</p>
+        <h2>Kratka porukica<3</h2>
+      </div>
+      <div class="message-card">
+        <p>Draga Nina,</p>
+
+<p>Želim ti najsretniji rođendan! Napravila sam ovu stranicu za nase slikiceee, od kada smo bile male pa nadalje. Jedino ih nisam postavila kronoloskim redom, aliii nema vezeee.</p>
+
+<p>Volim je tako jako puno i nadam se da ce ti sve ovakva vrsta pokloncica sviditt! Puno pusaaa ti saljemmmm<3</p>
+
+<p class="signature">Tvoja Laura 💜</p>
+      </div>
+    </section>
+
+
+
+    <section class="section gallery-section" id="gallery">
+  <div class="section-heading">
+    <p class="eyebrow">Galerija</p>
+  </div>
+
+  <div class="slideshow" aria-label="Photo slideshow">
+    <div class="slide-frame">
+      <img id="mainSlide" src="assets/photos/photo (1).jpg" alt="Memory photo 1" />
+
+      <button class="slide-btn prev" id="prevSlide" aria-label="Previous photo">‹</button>
+      <button class="slide-btn next" id="nextSlide" aria-label="Next photo">›</button>
+    </div>
+  </div>
+
+  <div class="gallery-controls">
+    <button class="btn secondary" id="playPauseBtn">Pauzica</button>
+    <button class="btn secondary" id="randomPhotoBtn">Random</button>
+  </div>
+
+  <div class="photo-grid" id="photoGrid" aria-label="Photo thumbnails"></div>
+</section>
+
+    <section class="section video-teaser-section" id="videos">
+      <div class="video-teaser-card">
+        <div>
+          <p class="eyebrow">Videjicii</p>
+          <p class="eyebrow">- Iskrenu cu ti rec, jedan od razloga zast sam se odlucila za ovaj poklon je zbog nasih iconic videjaa - </p>
+          <h2>Videoss </h2>
+         
+        </div>
+        <a href="videos.html" class="btn primary">Video page 🎬</a>
+      </div>
+    </section>
+
+
+    <section class="section fun-section" id="fun">
+      <div class="section-heading">
+        <p class="eyebrow">Fun corner</p>
+        <h2>Interactive birthday things</h2>
+      </div>
+
+      <div class="fun-grid">
+       
+       <article class="fun-card scratch-card-wrap">
+  <h3>Scratch surprise</h3>
+  <p>Se sicas ove iconic fotke koja je bila svugdi dosl? HiHi</p>
+
+  <div class="scratch-card image-scratch-card" id="scratchCard">
+    <div class="scratch-message">
+      <img src="assets/posebne/iconic.jpg" alt="Nina iconic photo">
+    </div>
+    <canvas id="scratchCanvas"></canvas>
+  </div>
+
+  <button class="btn secondary" id="resetScratchBtn">Reset scratch card</button>
+</article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Mit viel liebeee von deiner Lauraaa💜</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button>
+    <img id="lightboxImg" src="" alt="Selected memory photo" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>

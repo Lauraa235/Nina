@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nina's Birthday Videos 💜</title>
+  <meta name="description" content="A pastel purple birthday video page for Nina's 21st birthday." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="video-page">
+  <div class="floating-balloons" aria-hidden="true">
+    <span class="balloon b1"></span>
+    <span class="balloon b2"></span>
+    <span class="balloon b3"></span>
+    <span class="balloon b4"></span>
+    <span class="balloon b5"></span>
+  </div>
+
+  <header class="sub-hero" id="top">
+    <nav class="nav">
+      <a href="index.html" class="logo">Nina 21</a>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+      <div class="nav-links">
+        <a href="index.html#message">Porukica</a>
+        <a href="index.html#gallery">Galerija</a>
+        <a href="videos.html">Videos</a>
+        <a href="index.html#fun">Fun</a>
+      </div>
+    </nav>
+
+    <section class="hero-content compact-hero">
+      <p class="eyebrow">Video memories</p>
+      <h1>Little Clips for Nina</h1>
+      <br>
+      <div class="hero-actions">
+        <a href="#video-gallery" class="btn primary">Watch the videos</a>
+        <button class="btn secondary" id="confettiBtn">Video confetti 🎉</button>
+      </div>
+    </section>
+  </header>
+
+   <main>
+    <section class="section video-gallery-section" id="video-gallery">
+      <div class="section-heading">
+        <p class="eyebrow">Birthday cinema</p>
+       </div>
+
+      <div class="video-grid video-gallery">
+  <article class="video-card">
+    <video controls preload="metadata">
+      <source src="assets/videos/video-01.mp4" type="video/mp4" />
+      Your browser does not support this video.
+    </video>
+    <h3>Video 1</h3>
+  </article>
+
+  <article class="video-card">
+    <video controls preload="metadata">
+      <source src="assets/videos/video-02.mp4" type="video/mp4" />
+      Your browser does not support this video.
+    </video>
+    <h3>Video 2</h3>
+  </article>
+
+  <article class="video-card">
+    <video controls preload="metadata">
+      <source src="assets/videos/video-03.mp4" type="video/mp4" />
+      Your browser does not support this video.
+    </video>
+    <h3>Video 3</h3>
+  </article>
+
+  <article class="video-card">
+    <video controls preload="metadata">
+      <source src="assets/videos/video-04.mp4" type="video/mp4" />
+      Your browser does not support this video.
+    </video>
+    <h3>Video 4</h3>
+  </article>
+
+  <article class="video-card">
+    <video controls preload="metadata">
+      <source src="assets/videos/video-05.mp4" type="video/mp4" />
+      Your browser does not support this video.
+    </video>
+    <h3>Video 5</h3>
+  </article>
+  <article class="video-card">
+    <video controls preload="metadata">
+      <source src="assets/videos/video-06.mp4" type="video/mp4" />
+      Your browser does not support this video.
+    </video>
+    <h3>Video 6</h3>
+  </article>
+
+  <article class="video-card">
+    <video controls preload="metadata">
+      <source src="assets/videos/video-07.mp4" type="video/mp4" />
+      Your browser does not support this video.
+    </video>
+    <h3>Video 7</h3>
+  </article>
+  <article class="video-card">
+    <video controls preload="metadata">
+      <source src="assets/videos/video-08.mp4" type="video/mp4" />
+      Your browser does not support this video.
+    </video>
+    <h3>Video 8</h3>
+  </article>
+  <article class="video-card">
+    <video controls preload="metadata">
+      <source src="assets/videos/video-09.mp4" type="video/mp4" />
+      Your browser does not support this video.
+    </video>
+    <h3>Video 9</h3>
+  </article>
+</div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Made with love for Nina’s 21st birthday 💜</p>
+    <a href="index.html">Back to main page</a>
+  </footer>
+
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
